@@ -53,6 +53,7 @@ function App() {
           type="button"
           className="submit"
           onClick={handleFetch}
+          disabled={!username.trim()}
         >
           Fetch
         </button>
